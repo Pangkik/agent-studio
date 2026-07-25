@@ -1,0 +1,5 @@
+# runtime activity log (regenerated live; never commit)
+events.jsonl
+
+# os cruft
+.DS_Store
