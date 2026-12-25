@@ -18,8 +18,6 @@ Everything runs with zero external dependencies and no build step. `log_event.py
 
 I skipped npm, frameworks, and WebSockets in favor of Python's standard library HTTP server and 400 ms polling against a local JSONL file. Any terminal or hook can append a line to `events.jsonl` without keeping a persistent socket open.
 
-[ASK RAIN: Did you intend for `agent-studio.vercel.app` to host this repo? Currently that URL serves a different page ("AI Framework Builder").]
-
 ## How to run it
 
 ```sh
